@@ -1,0 +1,9 @@
+{
+    "1725567890": {
+        "student_id": "1725567890",
+        "nombre": "Juan Perez",
+        "tipo": "Regular",
+        "correo": "juan@yavirac.edu.ec",
+        "pagado": false
+    }
+}

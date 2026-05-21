@@ -1,0 +1,1 @@
+DATABASE_FILE = "data/dump_sistema.json"
